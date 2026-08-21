@@ -1,0 +1,6 @@
+{
+  "name": "AI-Based Food Waste Donation System",
+  "description": "An intelligent food waste donation and redistribution platform connecting Food Donors, NGOs, Volunteers, Beneficiary Centers, and Administrators with AI-powered food priority analysis, NGO recommendation, demand prediction, and real-time tracking.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
